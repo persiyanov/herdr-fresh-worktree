@@ -14,7 +14,7 @@ The plugin is a directory with a `herdr-plugin.toml` manifest and one zero-depen
 
 ```toml
 # herdr-plugin.toml
-id = "persiyanov.worktree-fresh"
+id = "persiyanov.fresh-worktree"
 name = "Fresh Worktree"
 version = "0.1.0"
 min_herdr_version = "0.7.0"
@@ -120,7 +120,7 @@ The plugin fetches from a remote and rewrites a branch ref, so its repeat and co
 
 ## Open decisions
 
-- None. Published as `persiyanov/herdr-fresh-worktree`; herdr plugin `id` is `persiyanov.worktree-fresh`.
+- None. Published as `persiyanov/herdr-fresh-worktree`; herdr plugin `id` is `persiyanov.fresh-worktree`.
 
 ## Related specs
 
