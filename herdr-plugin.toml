@@ -1,0 +1,10 @@
+id = "persiyanov.worktree-fresh"
+name = "Fresh Worktree"
+version = "0.1.0"
+min_herdr_version = "0.7.0"
+description = "Reset a newly created worktree to the latest origin default branch."
+platforms = ["linux", "macos", "windows"]
+
+[[events]]
+on = "worktree.created"
+command = ["node", "index.mjs"]

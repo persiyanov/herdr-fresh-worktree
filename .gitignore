@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# Internal delivery planning — the public design contract is specs/.
+docs/plans/
